@@ -1,53 +1,114 @@
-# Tiempo HDA (HDAT) - Project HDATIME
+# HDA Time (HDAT) — HDATIME
 
 **Time is the Origin of Everything**
 
-Official repository of the Tiempo HDA (HDAT) token - Project HDATIME.
+Official documentation repository of HDATIME and its digital asset, HDA Time (HDAT).
 
-## What is HDATIME?
+## About HDATIME
 
-HDATIME is the official project name and domain of the Tiempo HDA (HDAT) token. Native token of the HDA Nexus ecosystem, designed under the principle that **time is the most valuable asset**. HDAT is the verifiable digital asset on BNB Smart Chain that backs the entire ecosystem.
+HDATIME is an independent digital asset project developed around the principle of time as the origin of value. HDAT is a fixed-supply digital asset designed to facilitate access, participation and recognition of activity within ecosystems that integrate its utility. HDA NEXUS constitutes its first application.
 
-**HDAT is NOT an investment, security, share or financial instrument. It does not promise profit, interest or returns.**
+## Purpose and Vision
 
-### Purpose
-To quantify the value of time. It is not a generic utility token. It is a scarce asset (1,000,000), costly and exclusive that converts every minute of focus, management and execution into tangible and verifiable value.
+HDATIME seeks to develop practical applications connecting time, participation and value through digital technology. Its vision is independent and multisectoral, open to progressive development of new applications.
 
-### Vision
-To be the tokenized time standard applicable to any industry where time is the asset: real estate, transport, logistics, professional services, consulting, education, health, tourism and fleets.
+**Transformation + Time + Value + Strategy**
 
-**Formula: Transformation + Time + Value + Strategy**
+## Token Specifications
 
-## Tokenomics - Official
+| Parameter | Specification |
+|---|---|
+| Project | HDATIME |
+| Token name | HDA Time |
+| Symbol | HDAT |
+| Total supply | 1,000,000 HDAT |
+| Network | BNB Smart Chain |
+| Standard | BEP-20 |
+| Decimals | 18 |
+| Additional minting | Not implemented |
+| Deployment block | 72347046 |
+| Contract-level transaction taxes | None |
+| Compiler | Solidity v0.8.31+commit.fd3a2265 |
+| Declared compatibility | ^0.8.20 |
+| Optimization | Enabled |
+| Optimizer runs | 200 |
+| Source license | MIT |
+| Verification | Exact Match — BscScan |
 
-- **Name:** Tiempo HDA
-- **Project:** HDATIME
-- **Symbol:** HDAT
-- **Logo:** HDAT
-- **Total Supply:** 1,000,000 Fixed - Non Mintable
-- **Network:** BNB Smart Chain
-- **Standard:** BEP-20
-- **Decimals:** 18
-- **Contract:** 0xD74cacCbacA1e6F78CCE8BD4aD9C969d681Aa1CB - Verified on BscScan
-- **Creator:** 0xb8D337A7...eD68fB976
-- **Block:** 72347046 - ~270 days ago
-- **Taxes:** 0% Buy / 0% Sell
-- **Security:** Ownership Renounced - No admin keys - Liquidity Locked - Verified
+**Contract address:** `0xD74cacCbacA1e6F78CCE8BD4aD9C969d681Aa1CB`
 
-## Official Links
+[Verified contract source on BscScan](https://bscscan.com/address/0xD74cacCbacA1e6F78CCE8BD4aD9C969d681Aa1CB#code)
+
+## Technical Contract Documentation
+
+The official HDATIME repository includes the technical files corresponding to the smart contract deployed on BNB Smart Chain:
+
+- [contracts/HDAT.sol](contracts/HDAT.sol): contract source code.
+- [contracts/settings.json](contracts/settings.json): compilation settings.
+- [contracts/ABI.json](contracts/ABI.json): smart contract interaction interface.
+
+These files were recovered from the verified contract on BscScan and are preserved without modifications to facilitate consultation, transparency and independent verification.
+
+The official contract address is the reference for the authenticity of HDA Time (HDAT).
+
+## Tokenomics and Reserve Policy
+
+The initial distribution policy prioritizes long-term sustainability, controlled utility development and transparent reserve management.
+
+Reference distribution as of December 18, 2026, incorporating the reserve allocation policy approved on December 20, 2026:
+
+| Category | HDAT | Percentage |
+|---|---:|---:|
+| Strategic reserve | 799,991 | 79.9991% |
+| Initial utility reserve | 100,000 | 10% |
+| Liquidity pool | 99,254.7656 | 9.9255% |
+| Other holders | 754.2344 | 0.0754% |
+| **Total** | **1,000,000** | **100%** |
+
+Strategic and utility reserves represent approved accounting allocations within the original creator wallet. Operational segregation remains pending. Liquidity pool balances and external holdings may change through blockchain activity. HDAT does not establish a fixed monetary equivalence for ecosystem privileges.
+
+## Utility — First Application
+
+HDA NEXUS is the first ecosystem selected to integrate HDAT utility through an allocation, accumulation and redemption model associated with ecosystem privileges.
+
+The approved hybrid architecture combines a planned on-chain utility reserve with internal management through HDA SPACE. Operational integration and reserve controls are under development. Internal utility balances do not currently represent independently withdrawable on-chain tokens.
+
+## Liquidity and Market Policy
+
+HDAT has an existing liquidity pool on PancakeSwap V2.
+
+**Trading pair:** HDAT / BSC-USD
+
+**Pool address:** `0x369D6d6b5Dd257355D81A354F605644Bb5Cd813E`
+
+[View liquidity pool on BscScan](https://bscscan.com/address/0x369D6d6b5Dd257355D81A354F605644Bb5Cd813E)
+
+During its initial development stage, HDATIME prioritizes utility consolidation over market expansion. The pool has very limited liquidity according to the reference snapshot. Its existence does not guarantee price stability, market depth or continuous exchange availability. Liquidity is not represented as locked.
+
+## Security and Governance
+
+The HDAT smart contract has verified source code and does not implement privileged ownership, additional minting, administrative pausing or blacklisting functions.
+
+Independent security audit status: not established.
+
+HDATIME follows a centralized project governance model based on documented reserve policies, progressive custody controls and transparent decision-making. Holding HDAT does not confer corporate ownership or governance voting rights.
+
+## Regulatory Approach and Risk Disclosure
+
+HDATIME is designed for progressive utility development. HDAT does not promise interest, yield or financial returns.
+
+The project considers applicable regulatory requirements, including the European Markets in Crypto-Assets Regulation (MiCA). No claim of regulatory authorization, certification or formal MiCA compliance is made.
+
+Digital assets involve technological, custody, liquidity, regulatory and price volatility risks.
+
+## Official Resources
 
 - Website: https://hdatime.com
-- More Info: https://hdatime.com/mas-informacion/
-- BscScan: https://bscscan.com/address/0xD74cacCbacA1e6F78CCE8BD4aD9C969d681Aa1CB
-- GitHub: https://github.com/HDATimeOfficial/HDATime
+- Repository: https://github.com/HDATimeOfficial/HDATime
+- Blockchain explorer: [HDAT on BscScan](https://bscscan.com/address/0xD74cacCbacA1e6F78CCE8BD4aD9C969d681Aa1CB)
 
 ## Brand Assets
 
-- Official logos in /assets folder
-- Flat gray logo for BscScan integration: `HDAT_BscScan_32x32.svg` and PNGs 32x32, 64x64, 512x512
+Official visual identity resources are available in the [assets directory](assets/).
 
-## MiCA Compliance Notice
-
-This token is a utility token regulated by MiCA. It provides access to a service within the HDATime ecosystem. This repository does not offer any investment. No financial advice.
-
-Created with purpose. Official repository of Tiempo HDA (HDAT) - Project HDATIME.
+**HDATIME — Created with purpose.**
