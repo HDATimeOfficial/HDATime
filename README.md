@@ -105,6 +105,7 @@ Digital assets involve technological, custody, liquidity, regulatory and price v
 
 - Website: https://hdatime.com
 - Repository: https://github.com/HDATimeOfficial/HDATime
+- [Whitepaper v2.0 (English PDF)](HDATIME-Whitepaper-EN.pdf)
 - Blockchain explorer: [HDAT on BscScan](https://bscscan.com/address/0xD74cacCbacA1e6F78CCE8BD4aD9C969d681Aa1CB)
 
 ## Brand Assets
