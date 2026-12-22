@@ -1,12 +1,13 @@
+
 # HDA Time (HDAT) — HDATIME
 
 **Time is the Origin of Everything**
 
-Official documentation repository of HDATIME and its digital asset, HDA Time (HDAT).
+Official documentation repository of HDATIME, the brand identity of the digital asset HDA Time (HDAT).
 
 ## About HDATIME
 
-HDATIME is an independent digital asset project developed around the principle of time as the origin of value. HDAT is a fixed-supply digital asset designed to facilitate access, participation and recognition of activity within ecosystems that integrate its utility. HDA NEXUS constitutes its first application.
+HDATIME is an independent digital asset based on the principle of time as the origin of value. HDAT is a fixed-supply digital asset designed to facilitate access, participation and recognition of activity within ecosystems that integrate its utility. HDA NEXUS has been selected as its first application.
 
 ## Purpose and Vision
 
@@ -18,7 +19,7 @@ HDATIME seeks to develop practical applications connecting time, participation a
 
 | Parameter | Specification |
 |---|---|
-| Project | HDATIME |
+| Brand identity | HDATIME |
 | Token name | HDA Time |
 | Symbol | HDAT |
 | Total supply | 1,000,000 HDAT |
@@ -77,13 +78,13 @@ The approved hybrid architecture combines a planned on-chain utility reserve wit
 
 HDAT has an existing liquidity pool on PancakeSwap V2.
 
-**Trading pair:** HDAT / BSC-USD
+**Trading pair:** HDAT / USDT (displayed as BSC-USD on BscScan).
 
 **Pool address:** `0x369D6d6b5Dd257355D81A354F605644Bb5Cd813E`
 
 [View liquidity pool on BscScan](https://bscscan.com/address/0x369D6d6b5Dd257355D81A354F605644Bb5Cd813E)
 
-During its initial development stage, HDATIME prioritizes utility consolidation over market expansion. The pool has very limited liquidity according to the reference snapshot. Its existence does not guarantee price stability, market depth or continuous exchange availability. Liquidity is not represented as locked.
+During its initial utility development stage, HDATIME prioritizes utility consolidation over market expansion. The pool has very limited liquidity according to the reference snapshot. Its existence does not guarantee price stability, market depth or continuous exchange availability. Liquidity is not represented as locked.
 
 ## Security and Governance
 
@@ -91,13 +92,13 @@ The HDAT smart contract has verified source code and does not implement privileg
 
 Independent security audit status: not established.
 
-HDATIME follows a centralized project governance model based on documented reserve policies, progressive custody controls and transparent decision-making. Holding HDAT does not confer corporate ownership or governance voting rights.
+HDATIME follows a centralized governance model based on documented reserve policies, progressive custody controls and transparent decision-making. Holding HDAT does not confer corporate ownership or governance voting rights.
 
 ## Regulatory Approach and Risk Disclosure
 
 HDATIME is designed for progressive utility development. HDAT does not promise interest, yield or financial returns.
 
-The project considers applicable regulatory requirements, including the European Markets in Crypto-Assets Regulation (MiCA). No claim of regulatory authorization, certification or formal MiCA compliance is made.
+The regulatory approach considers applicable requirements, including the European Markets in Crypto-Assets Regulation (MiCA). No claim of regulatory authorization, certification or formal MiCA compliance is made.
 
 Digital assets involve technological, custody, liquidity, regulatory and price volatility risks.
 
@@ -105,7 +106,7 @@ Digital assets involve technological, custody, liquidity, regulatory and price v
 
 - Website: https://hdatime.com
 - Repository: https://github.com/HDATimeOfficial/HDATime
-- [Whitepaper v2.0 (English PDF)](HDATIME-Whitepaper-EN.pdf)
+- [Whitepaper v2.1 (English PDF)](HDATIME-Whitepaper-EN.pdf)
 - Blockchain explorer: [HDAT on BscScan](https://bscscan.com/address/0xD74cacCbacA1e6F78CCE8BD4aD9C969d681Aa1CB)
 
 ## Brand Assets
